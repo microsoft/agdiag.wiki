@@ -4,7 +4,7 @@
 
 [Generate Logs for AGDiag to Analyze](https://github.com/microsoft/agdiag/wiki/Generate-Logs-for-AGDiag-to-Analyze)
 
-[Locate CB and Prepare files for AGDiag analysis](https://github.com/microsoft/agdiag/wiki/Locate-CAB-and-Prepare-files-for-AGDiag-analysis)
+[Locate CAB file and Prepare files for AGDiag analysis](https://github.com/microsoft/agdiag/wiki/Locate-CAB-and-Prepare-files-for-AGDiag-analysis)
 
 [AGDiag Run Against Logs](https://github.com/microsoft/agdiag/wiki/Execute-AGDiag-and-Select-Folder-Containing-TSS-Logs)
 
