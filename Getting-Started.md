@@ -2,7 +2,9 @@
 
 [Install and Launch AGDiag](https://github.com/microsoft/agdiag/wiki/Install-and-Launch-AGDiag)
 
-Generate Logs for AGDiag to Analyze
+[Generate Logs for AGDiag to Analyze](https://github.com/microsoft/agdiag/wiki/Generate-Logs-for-AGDiag-to-Analyze)
+
+Locate CAB and Prepare files for AGDiag analysis
 
 Interpreting AGDiag Report
 
