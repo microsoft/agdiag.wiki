@@ -8,5 +8,5 @@
 
 [AGDiag Run Against Logs](https://github.com/microsoft/agdiag/wiki/Execute-AGDiag-and-Select-Folder-Containing-TSS-Logs)
 
-Interpreting AGDiag Report
+[How To Read The AGDiag Report](https://github.com/microsoft/agdiag/wiki/Interpreting-AGDiag-Report)
 
