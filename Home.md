@@ -1,1 +1,1 @@
-Welcome to the agdiag wiki!
+## [Getting Started with AGDiag](https://github.com/microsoft/agdiag/wiki/Getting-Started)
