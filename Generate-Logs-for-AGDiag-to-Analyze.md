@@ -1,4 +1,3 @@
-## Generate Logs for AGDiag to Analyze
 
 In order to diagnose an availability group RESOLVING or failover event, use TSS to collect logs on the SQL Server instance that was in the primary role at the time of the event. 
 
