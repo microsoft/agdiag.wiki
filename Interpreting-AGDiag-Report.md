@@ -1,7 +1,8 @@
 
 ### The AG Diag Splash Screen Details AGDiag Capabilities and Version Information
 
-![The AG Diag Splash Screen Includes Instructions and Version Information](https://github.com/microsoft/agdiag/blob/main/How%20to%20Read%20AGDiagReport/1%20agdiagsplashscreen.png)
+![The AG Diag Splash Screen Includes Instructions and Version Information]
+[[/images/How to Read AGDiagReport/1_20agdiagsplashscreen.png]]
 
 ### AGDiag Reports on the Logs Analyzed in the Initialize Section
 
