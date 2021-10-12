@@ -3,8 +3,8 @@
 
 
 
-![ 1 Locate TSS Cab](https://github.com/microsoft/agdiag/blob/main/Generate%20Logs%20For%20AGDiag%20to%20Analyze/LocateTSSCabAndUnzip.png)
+[[/images/LocateTSSCabAndUnzip.png]]
 
 
 
-![ 2 Extract TSS SQL Server logs](https://github.com/microsoft/agdiag/blob/main/Generate%20Logs%20For%20AGDiag%20to%20Analyze/ExtractTSSSQLLogs.png)
+[[/images/ExtractTSSSQLLogs.png]]
