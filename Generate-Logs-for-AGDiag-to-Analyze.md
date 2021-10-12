@@ -7,6 +7,7 @@
    https://aka.ms/getTSS
    ```
 
+
 ![ 1 Download TSS](https://github.com/microsoft/agdiag/blob/main/Generate%20Logs%20For%20AGDiag%20to%20Analyze/1%20DownloadTSS.png)
 
 ### Click Save As to save the zipped binaries to a folder
