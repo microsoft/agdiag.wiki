@@ -10,5 +10,5 @@
 
 [How To Read The AGDiag Report](https://github.com/microsoft/agdiag/wiki/Interpreting-AGDiag-Report)
 
-[Known Issues with AGDiag]
+[Known Issues with AGDiag](https://github.com/microsoft/agdiag/wiki/Known-Issues-with-AGDiag)
 
